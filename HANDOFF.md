@@ -39,3 +39,9 @@ Sources: ~/Desktop/Agency/Clients/Picklr/01-footage.
 - SimpleShots deck page copy (`simpleshots-rebrand/`) not yet run through humanizer.
 - Faces/minors in Picklr tiles are Nick's call; 85s FV event cut left out (52 MB).
 - Voice sample for humanizer: ~/.claude/skills/humanizer/nick-voice-sample.md
+
+## /padel-work-samples/ (added 2026-12-14)
+Unlisted, noindex page for the Bay Padel pitch: https://www.glenny.digital/padel-work-samples/ . Not linked from the homepage.
+Built from the `/AI/` page's styles (copied into `padel-work-samples/styles.css` plus a padel block at the end) and its own `page.js` (one video plays at a time, click-to-enlarge lightbox).
+Media is in `padel-work-samples/media/`: graded event photos, the existing Picklr graphics as web JPGs, two Inflatable Madness reels and the Family Fest 15s cut (H.264 faststart, posters), and three spec posts in Bay Padel's feed style.
+Bay Padel's logo, photos and font are not used. The spec posts are set in Figtree, labeled as spec on the page, and their source HTML is in the LinkedIn outreach project under `samples/2026-12-bay-padel/spec-src/`. The Nightmare reels are reused from `content/the-picklr/videos/`.
