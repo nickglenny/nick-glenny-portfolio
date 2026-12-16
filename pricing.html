@@ -7,35 +7,116 @@
 <title>Studio content pricing | Nick Glenny</title>
 <meta name="description" content="Monthly content creation, scheduling, paid ads and customer follow-up support for Pilates and fitness studios in Orange County.">
 <link rel="icon" href="favicon.ico">
-<link rel="stylesheet" href="site-files/lib/vendor/drawably/style.css">
+<meta name="theme-color" content="#090909">
+<link rel="preload" href="site-files/fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Decalotype;src:url('site-files/fonts/Decalotype-Regular.otf');font-weight:400;font-display:swap}
-@font-face{font-family:Decalotype;src:url('site-files/fonts/Decalotype-Italic.otf');font-style:italic;font-display:swap}
-@font-face{font-family:Inter;src:url('site-files/fonts/c5738de8-f098-492e-8a24-79e9b987da46.woff2');font-weight:400;font-display:swap}
-:root{--bg:#EFEAD8;--ink:#1A1612;--muted:#615C51;--accent:#C2410C;--line:#1a161226;--drawably-stroke:var(--ink);--drawably-fill:var(--ink);--drawably-paper:var(--bg)}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.65}a{color:inherit}nav{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px clamp(20px,5vw,64px);border-bottom:1px solid var(--line)}.brand{font-weight:700;text-decoration:none;font-size:18px}.nav-links{display:flex;flex-wrap:wrap;gap:26px}.nav-links a{font-size:12px;text-transform:uppercase;letter-spacing:.08em;text-decoration:none}.nav-links a[aria-current]{color:var(--accent)}main{max-width:1320px;margin:auto;padding:0 clamp(20px,5vw,64px)}.intro{padding:84px 0 64px;max-width:1000px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:0 0 24px}h1,h2,h3{font-family:Decalotype,Arial,sans-serif;font-weight:400;line-height:1.04;letter-spacing:-.02em}h1{font-size:clamp(44px,6.4vw,88px);margin:0 0 28px}h1 em{display:block;color:var(--accent)}.intro>p:last-child{font-size:18px;max-width:700px;color:var(--muted)}.packages{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}.package{min-width:0;padding:clamp(24px,3vw,42px);border:1px solid var(--line);display:flex;flex-direction:column;background:#f8f4e8}.package h2{font-size:clamp(32px,3.6vw,48px);margin:0 0 20px}.fit{font-weight:600;margin:0 0 18px}.description{color:var(--muted);margin:0 0 24px}.includes{font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:8px 0 10px}.package ul{margin:0 0 30px;padding-left:20px}.package li{padding:6px 0;line-height:1.65}.package li::marker{color:var(--accent)}.price-block{margin-top:auto;border-top:1px solid var(--line);padding-top:26px}.price{font-family:Decalotype,sans-serif;font-size:clamp(24px,2.8vw,34px);line-height:1.3;margin:0 0 18px;overflow-wrap:anywhere}.price span{font-family:Inter,system-ui,sans-serif;font-size:14px}.setup{font-size:14px;margin:0 0 24px}.cta{display:inline-flex;justify-content:center;align-items:center;gap:20px;padding:16px 24px;text-decoration:none;font-size:13px;letter-spacing:.03em;font-weight:600;background:var(--ink);color:var(--bg);border-radius:6px}.cta span{font-size:20px;line-height:1}.growth{background:var(--ink);color:var(--bg);border-color:var(--ink);--line:#efead833;--drawably-stroke:var(--bg);--drawably-fill:var(--bg);--drawably-paper:var(--ink)}.growth .description{color:#d0c9b7}.growth li::marker{color:#ed986f}.growth .price-block{border-top-color:#efead833}.growth .cta{background:var(--bg);color:var(--ink)}.comparison{padding:80px 0 64px}.comparison h2{font-size:clamp(34px,4vw,50px);margin:0 0 28px}.table-scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:600px;text-align:left;font-size:14px}caption{text-align:left}th,td{padding:19px 16px;border-bottom:1px solid var(--line);vertical-align:top}thead th{font-family:Decalotype,sans-serif;font-size:25px;line-height:1.2;font-weight:400;border-top:1px solid var(--line)}thead th:first-child{width:35%}tbody th{font-weight:400}td{width:32.5%;overflow-wrap:anywhere}.included{color:var(--accent)}.note{font-size:14px;color:var(--muted);margin:24px 0 0}.closing{border-top:1px solid var(--line);padding:48px 0 64px;display:flex;align-items:center;justify-content:space-between;gap:24px}.closing h2{font-size:36px;margin:0 0 12px}.closing p{margin:0;max-width:600px;color:var(--muted)}footer{border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding:28px clamp(20px,5vw,64px);font-size:13px}a:focus-visible,.table-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:6px}.drawably-svg{animation-duration:1600ms!important}
-.package-guidance{border-top:1px solid var(--line);padding:48px 0 56px;max-width:900px}.package-guidance h2{font-size:clamp(34px,4vw,50px);margin:0 0 24px}.package-guidance p{color:var(--muted);margin:0 0 20px}.package-guidance strong{color:var(--ink)}.package-guidance p:last-child{margin-bottom:0}
-@media(max-width:760px){.intro{padding:56px 0 40px}.packages{grid-template-columns:1fr}.comparison{padding:56px 0 40px}.closing{flex-direction:column;align-items:flex-start}.nav-links{gap:16px}.nav-links a{font-size:11px}.package{padding:28px 24px}.price{font-size:27px}h1{font-size:clamp(40px,9.5vw,62px)}}
-@media(max-width:420px){nav{align-items:flex-start;gap:16px}.nav-links{justify-content:flex-end;gap:10px 14px}.intro>p:last-child{font-size:16px}}
+/* Same tokens as index.html: five colors, one font, square corners, one control height. */
+@font-face { font-family: Mona; font-weight: 200 900; font-stretch: 75% 125%; src: url(site-files/fonts/mona-sans-latin-wdth-normal.woff2) format('woff2'); font-display: block; }
+:root {
+  --bg: #090909; --panel: #151515; --text: #F1EEE8; --muted: #B4B0A8; --amber: #FFB23E;
+  --amber-hi: #FFCB73; --on-amber: #141005; --rule: rgba(241, 238, 232, .16);
+  --pad: clamp(20px, 2.8vw, 40px);
+  --s1: 8px; --s2: 16px; --s3: 24px; --s4: 40px; --s5: 72px; --s6: 120px;
+  --t-xs: 14px; --t-sm: 15px; --t-body: 17px;
+  --t-h3: clamp(21px, 1.9vw, 24px); --t-h2: clamp(27px, 2.7vw, 40px); --t-h1: clamp(40px, 5.4vw, 72px);
+  --measure: 440px; --measure-wide: 560px;
+  --btn-h: 52px; --line: 1.5px;
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--bg); color: var(--text); font: 400 var(--t-body)/1.55 Mona, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, .logo { font-weight: 800; font-stretch: 118%; letter-spacing: -.03em; line-height: 1.04; text-wrap: balance; }
+:focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; height: var(--btn-h); padding: 0 var(--s3); font-weight: 600; white-space: nowrap; border: var(--line) solid transparent; transition: transform .18s, background .18s, color .18s; }
+.btn.primary { background: var(--amber); color: var(--on-amber); }
+.btn.primary:hover { transform: translateY(-3px); background: var(--amber-hi); }
+.btn.outline { border-color: var(--text); }
+.btn.outline:hover { background: var(--text); color: var(--bg); }
+
+.page { max-width: 1240px; margin: 0 auto; padding: 0 var(--pad); }
+.top { display: flex; align-items: center; justify-content: space-between; gap: var(--s2) var(--s3); flex-wrap: wrap; padding: var(--pad) 0; }
+.logo { font-size: var(--t-h3); white-space: nowrap; }
+.top nav { display: flex; align-items: center; gap: var(--s3); font-weight: 600; font-size: var(--t-sm); }
+.top nav a:not(.btn) { color: var(--muted); padding: var(--s2) 0; text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: var(--line); text-underline-offset: 6px; transition: color .18s; }
+.top nav a:not(.btn):hover, .top nav a[aria-current] { color: var(--text); }
+.top nav a[aria-current] { text-decoration-color: var(--amber); }
+
+.intro { padding: var(--s5) 0; }
+.intro h1 { font-size: var(--t-h1); }
+.intro p { margin-top: var(--s3); max-width: var(--measure-wide); color: var(--muted); }
+.intro p strong { display: block; color: var(--text); font-weight: 600; }
+
+.packages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s1); }
+.package { display: flex; flex-direction: column; padding: var(--s4); background: var(--panel); }
+.package h2 { font-size: var(--t-h2); }
+.package p { margin-top: var(--s2); color: var(--muted); max-width: var(--measure-wide); }
+.package .fit { color: var(--text); font-weight: 600; }
+.package .includes { margin-top: var(--s4); color: var(--text); font-weight: 600; font-size: var(--t-sm); }
+.package ul { list-style: none; padding: 0; margin: var(--s1) 0 var(--s4); }
+.package li { padding: var(--s1) 0 var(--s1) var(--s3); position: relative; color: var(--muted); }
+/* one small amber square marks each service */
+.package li::before { content: ''; position: absolute; left: 0; top: calc(var(--s1) + .55em); width: 8px; height: 8px; background: var(--amber); }
+.package .foot { margin-top: auto; }
+.package .setup { margin: 0 0 var(--s3); font-size: var(--t-sm); }
+
+section { padding-top: var(--s6); }
+section.packages { padding-top: 0; }
+section > h2 { font-size: var(--t-h2); }
+.table-scroll { margin-top: var(--s4); overflow-x: auto; }
+table { width: 100%; min-width: 620px; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: var(--s2) var(--s3) var(--s2) 0; text-align: left; vertical-align: top; border-bottom: var(--line) solid var(--rule); }
+thead th { font-weight: 800; font-stretch: 118%; letter-spacing: -.03em; line-height: 1.15; vertical-align: bottom; }
+tbody th { font-weight: 400; }
+td { color: var(--muted); }
+td.included { color: var(--text); font-weight: 600; }
+.note { margin-top: var(--s3); color: var(--muted); font-size: var(--t-sm); max-width: var(--measure-wide); }
+.guidance p { margin-top: var(--s3); color: var(--muted); max-width: 720px; }
+.guidance strong { color: var(--text); font-weight: 600; }
+.guidance a { color: var(--text); text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: var(--line); text-underline-offset: 4px; }
+.closing { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--s3) var(--s4); flex-wrap: wrap; padding-bottom: var(--s5); }
+.closing h2 { font-size: var(--t-h1); }
+.closing p { margin-top: var(--s3); color: var(--muted); max-width: var(--measure); }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s1) var(--s3); padding: var(--s3) 0 var(--s4); font-size: var(--t-xs); color: var(--muted); }
+footer a { padding: var(--s1) 0; }
+footer a:hover { color: var(--text); }
+
+@media (max-width: 760px) {
+  :root { --s6: 88px; --t-h1: 11vw; --t-h2: 7.4vw; }
+  .packages { grid-template-columns: minmax(0, 1fr); }
+  .package { padding: var(--s3); }
+  .top nav { gap: var(--s2); }
+  .top nav .btn { display: none; }
+  /* the comparison fits the screen: no sideways scroll */
+  table { min-width: 0; font-size: var(--t-xs); }
+  th, td { padding-right: var(--s2); }
+  thead th { font-stretch: 100%; letter-spacing: 0; }
+  tbody th { width: 38%; }
+  footer { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
 <body>
-<nav aria-label="Main navigation"><a class="brand" href="index.html">Nick Glenny</a><div class="nav-links"><a href="index.html#work">Work</a><a href="pricing.html" aria-current="page">Pricing</a><a href="index.html#contact">Contact</a></div></nav>
+<div class="page">
+<header class="top">
+  <a class="logo" href="index.html">Nick Glenny</a>
+  <nav aria-label="Main navigation"><a href="index.html#work">Work</a><a href="pricing.html" aria-current="page">Packages</a><a href="index.html#contact">Contact</a><a class="btn primary" href="index.html#contact">Discuss your project</a></nav>
+</header>
 <main>
-<header class="intro"><p class="eyebrow">Monthly studio support / Orange County</p><h1>Consistent content for your studio. <em>Support that fits your needs.</em></h1><p>Monthly content creation for Pilates and fitness studios across Orange County. Get your shoots, editing and posting handled, with the option to add paid ads and customer follow-up support.</p></header>
+<div class="intro"><h1>Consistent content for your studio</h1><p><strong>Support that fits your needs</strong>Monthly content creation for Pilates and fitness studios across Orange County. Get your shoots, editing and posting handled, with the option to add paid ads and customer follow-up support.</p></div>
 <section class="packages" aria-label="Monthly packages">
 <article class="package">
-<h2>Content Creation<br>&amp; Scheduling</h2><p class="fit">For owners who want consistent studio content with less work on their plate.</p><p class="description">Keep your studio’s classes, instructors and community in view. We plan, create and schedule your content so you can spend less time managing posts.</p>
+<h2>Content Creation<br>&amp; Scheduling</h2><p class="fit">For owners who want consistent studio content with less work on their plate.</p><p>Keep your studio’s classes, instructors and community in view. We plan, create and schedule your content so you can spend less time managing posts.</p>
 <p class="includes">Monthly services include</p><ul><li>Planned on-site photo and video shoots</li><li>Short-form video editing and edited photos</li><li>Captions and a content calendar</li><li>Scheduling on agreed platforms</li></ul>
-<div class="price-block"><a class="cta" href="index.html#contact">Discuss your project <span aria-hidden="true">→</span></a></div>
+<div class="foot"><a class="btn outline" href="index.html#contact">Discuss your project</a></div>
 </article>
-<article class="package growth">
-<h2>Content + Ads<br>&amp; Funnel Management</h2><p class="fit">For studios that also need support with customer acquisition and follow-up.</p><p class="description">Keep the same consistent content foundation, with paid social ad management and an agreed follow-up process to support the path from inquiry to membership invitation.</p>
+<article class="package">
+<h2>Content + Ads<br>&amp; Funnel Management</h2><p class="fit">For studios that also need support with customer acquisition and follow-up.</p><p>Keep the same consistent content foundation, with paid social ad management and an agreed follow-up process to support the path from inquiry to membership invitation.</p>
 <p class="includes">Monthly services include</p><ul><li>Everything in Content Creation &amp; Scheduling</li><li>Paid social ad management on agreed channels</li><li>Management of the agreed customer follow-up funnel: inquiries, class booking, confirmations and reminders, no-show rescheduling, post-class feedback, and membership invitations</li><li>Performance reporting</li><li>Maintenance of the agreed funnel and its integrations</li></ul>
-<div class="price-block"><p class="setup">An initial setup fee is separate from monthly services and quoted for configuring and testing the agreed follow-up process and integrations.</p><a class="cta" href="index.html#contact">Discuss your project <span aria-hidden="true">→</span></a></div>
+<div class="foot"><p class="setup">An initial setup fee is separate from monthly services and quoted for configuring and testing the agreed follow-up process and integrations.</p><a class="btn outline" href="index.html#contact">Discuss your project</a></div>
 </article>
 </section>
-<section class="comparison" aria-labelledby="comparison-title"><h2 id="comparison-title">Compare the packages</h2><div class="table-scroll" role="region" aria-label="Package comparison, scroll horizontally on small screens" tabindex="0"><table><thead><tr><th scope="col">Service</th><th scope="col">Content Creation<br>&amp; Scheduling</th><th scope="col">Content + Ads<br>&amp; Funnel Management</th></tr></thead><tbody>
+<section aria-labelledby="comparison-title"><h2 id="comparison-title">Compare the packages</h2><div class="table-scroll" role="region" aria-label="Package comparison, scroll horizontally on small screens" tabindex="0"><table><thead><tr><th scope="col">Service</th><th scope="col">Content Creation<br>&amp; Scheduling</th><th scope="col">Content + Ads<br>&amp; Funnel Management</th></tr></thead><tbody>
 <tr><th scope="row">Planned on-site shoots</th><td class="included">Included</td><td class="included">Included</td></tr>
 <tr><th scope="row">Edited videos, photos and captions</th><td class="included">Included</td><td class="included">Included</td></tr>
 <tr><th scope="row">Content calendar and scheduling</th><td class="included">Included</td><td class="included">Included</td></tr>
@@ -45,18 +126,15 @@
 <tr><th scope="row">Ongoing funnel maintenance</th><td>Not included</td><td class="included">Included</td></tr>
 <tr><th scope="row">Initial funnel setup</th><td>Not included</td><td>Quoted separately</td></tr>
 </tbody></table></div><p class="note">Pricing is tailored to your studio and the agreed monthly scope. Advertising spend and third-party software costs are additional.</p></section>
-<section class="package-guidance" aria-labelledby="guidance-title">
+<section class="guidance" aria-labelledby="guidance-title">
 <h2 id="guidance-title">Which is best for me?</h2>
 <p><strong>Content Creation &amp; Scheduling</strong> is a good fit if your main priority is keeping your studio visible with regular photos, reels and social posts, while taking content planning and posting off your plate.</p>
 <p><strong>Content + Ads &amp; Funnel Management</strong> may be a better fit if you have an advertising budget or are already running paid ads. It adds support for your campaigns and the follow-up after someone inquires, from class booking and reminders to membership invitations.</p>
 <p>Unsure which package fits, or how it would work with your current setup? <a href="index.html#contact">Send an inquiry</a> and we can clear up your questions and agree on the support your studio needs.</p>
 </section>
-<section class="closing"><div><h2>Let’s talk about your studio.</h2><p>Share what you need help with, and we’ll work through the scope together.</p></div><a class="cta" href="index.html#contact">Discuss your project <span aria-hidden="true">→</span></a></section>
+<section class="closing"><div><h2>Let’s talk about your studio</h2><p>Share what you need help with, and we’ll work through the scope together.</p></div><a class="btn primary" href="index.html#contact">Discuss your project</a></section>
 </main>
-<footer><span>Nick Glenny · Orange County, CA</span><a href="mailto:nickglenny@gmail.com">nickglenny@gmail.com</a></footer>
-<script type="module">
-import { drawablyButton } from './site-files/lib/vendor/drawably/dist/index.js';
-for (const [index, element] of [...document.querySelectorAll('.cta')].entries()) drawablyButton(element, { variant: 'solid', seed: 80 + index, roughness: .9, boil: 1.4 });
-</script>
+<footer><span>Nick Glenny. Orange County, CA. Remote nationwide.</span><a href="mailto:nickglenny@gmail.com">nickglenny@gmail.com</a></footer>
+</div>
 </body>
 </html>
