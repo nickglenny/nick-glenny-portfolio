@@ -173,6 +173,7 @@ h1, h2, h3 { line-height: 1.04; text-wrap: balance; }
 .plans p { color: var(--muted); margin-top: var(--s1); max-width: var(--measure); }
 .about { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--s4); align-items: start; }
 .about h2 { grid-column: 1 / -1; }
+.about:not(:has(img)) { grid-template-columns: minmax(0, 1fr); }
 .about h2 .l { display: block; }
 .about p { color: var(--muted); max-width: var(--measure-wide); }
 .about p + p { margin-top: var(--s2); }
@@ -596,7 +597,6 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
       <p>Marketing clicked next, and it started with psychology: why someone walks into a class on a Tuesday and signs up, what shifts between the first email and the third, what makes a person finally do the thing they've put off for two years. I studied computer science for a year, then finished an associate's in business administration. Most of what I know about buyer behavior came from watching it happen on the studio floor. People's decisions about their bodies are personal, and figuring out why they make them is the part I like.</p>
       <p>This business is where those two things meet. I started with fitness studios and still work with them first, and the same approach works for any service business trying to get someone from interested to signed up. If the studio stays full, more people get what I got out of it.</p>
     </div>
-    <div class="rows"><div class="row"><div class="t" style="--ar: .8"><img src="content/about/photos/nick-portrait.jpg" alt="Nick Glenny" loading="lazy"></div></div></div>
   </section>
 
   <section class="sec" id="faq">
