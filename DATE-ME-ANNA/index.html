@@ -85,7 +85,10 @@ a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(-
 .moms .two{grid-template-columns:1.75fr 1fr}
 .road .two{grid-template-columns:.75fr 1.7778fr}
 .moms .frame{height:clamp(300px,34vw,490px)}
-.road .frame{height:auto;aspect-ratio:3/4}
+.road .frame,.date .frame{height:auto;aspect-ratio:3/4}
+.date .two{grid-template-columns:1.3333fr .75fr}
+.date .wide .frame{aspect-ratio:4/3}
+.pair.date{padding:var(--s3) var(--s4) var(--s5)}
 .road .wide .frame{aspect-ratio:16/9}
 .pause{position:absolute;right:12px;bottom:12px;border:0;background:var(--paper);color:var(--ink);font:700 var(--small)/1 "Mona Sans",system-ui,sans-serif;padding:14px 16px;cursor:pointer}
 .pause:hover{background:var(--amber)}
@@ -112,7 +115,7 @@ footer a{color:var(--ink);font-weight:700;white-space:nowrap;text-underline-offs
   .miles .big{font-size:84px}.miles .row{gap:12px}
   .total output{font-size:34px}
   .pair .two{grid-template-columns:minmax(0,1fr);gap:32px}
-  .pair .frame,.road .frame{height:auto;aspect-ratio:4/5}
+  .pair .frame,.road .frame,.date .frame,.date .wide .frame{height:auto;aspect-ratio:4/5}
   .moms .wide .frame{aspect-ratio:4/3}
   .road .wide .frame{aspect-ratio:16/9}
   .log li{grid-template-columns:118px 1fr}
@@ -215,6 +218,19 @@ footer a{color:var(--ink);font-weight:700;white-space:nowrap;text-underline-offs
         <li><b>Now</b><span>Working on running his own marketing agency, currently the CEO &amp; the intern</span></li>
         <li class="next"><b>Next service</b><span>Coffee with you</span></li>
       </ol>
+    </div>
+  </section>
+
+  <section class="pair date" aria-label="Date view">
+    <div class="two">
+      <figure class="shot wide">
+        <div class="frame"><img src="photos/date-pov.jpg" width="1300" height="1733" loading="lazy" alt="Nick across a restaurant table with a bowl of pasta, seen from the other seat" style="--pos:center 56%"></div>
+        <figcaption><b>Date POV</b></figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="frame"><img src="photos/holiday.jpg" width="840" height="1120" loading="lazy" alt="Nick in a red sweater holding a drink in front of a Christmas tree" style="--pos:center 30%"></div>
+        <figcaption><b>Holiday trim</b>Seasonal red finish, tree not included</figcaption>
+      </figure>
     </div>
   </section>
 
